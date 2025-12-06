@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="lilToon.Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="lilToon.Editor.External.csproj" />
+  <Project Path="../Desktop/Dimash/module11/module11.csproj" />
+</Solution>
